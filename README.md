@@ -1,16 +1,15 @@
 # 👥 Customer Segmentation — RFM Analysis
 
 ## 🔎 Overview
-
 This project performs **RFM analysis** (Recency, Frequency, Monetary) to segment customers based on their purchasing behavior.  
 **Goal:** identify **Loyal**, **New**, **At Risk**, and **Lost** customers and quantify their value to the business.
 
-Dataset: [Online Retail II](https://www.kaggle.com/datasets/lakshmi25npathi/online-retail-dataset)
+## Dataset:
+[Online Retail II](https://www.kaggle.com/datasets/lakshmi25npathi/online-retail-dataset)
 
 ---
 
 ## 🧰 Tech Stack
-
 - **Python**: pandas, numpy
 - **Visualization**: matplotlib, seaborn
 - **Environment**: Jupyter Notebook
@@ -18,7 +17,6 @@ Dataset: [Online Retail II](https://www.kaggle.com/datasets/lakshmi25npathi/onli
 ---
 
 ## 📁 Project Structure
-
 Customer_Segmentation_RFM/
 │── data/
 │ └── online_retail.xlsx
@@ -32,7 +30,6 @@ Customer_Segmentation_RFM/
 ---
 
 ## 🧪 Methodology
-
 1. **Clean** data: remove returns/duplicates, filter positive quantities, compute `TotalPrice`.
 2. **Build RFM table** at the **CustomerID** level:
    - **R (Recency):** days since last purchase
@@ -45,7 +42,6 @@ Customer_Segmentation_RFM/
 ---
 
 ## 📊 Key Insights (replace with your results)
-
 - **Loyal** customers show the highest Monetary value and above-average Frequency.
 - **At Risk** customers have long Recency and still meaningful Monetary — targeted reactivation can pay off.
 - A small **VIP**-like group (high F & M) contributes disproportionally to revenue (Pareto pattern).
@@ -54,13 +50,11 @@ Customer_Segmentation_RFM/
 ---
 
 ## 🖼 Visualizations
-
 ![RFM Segments](images/rfm_segments.png)
 
 ---
 
 ## 🚀 How to Run
-
 ```bash
 git clone https://github.com/Blladerunner/customer-segmentation-rfm-analysis.git
 cd customer-segmentation-rfm-analysis
@@ -73,3 +67,4 @@ pip install -r requirements.txt
 python -m notebook notebooks/rfm_analysis.ipynb
 
 ```
+🔙 [Back to Portfolio](https://github.com/BlladeRunner)
